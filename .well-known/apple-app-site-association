@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["QF2XXD77A4.com.teve.petguardia"],
+        "components": [{"/": "/petguardian-privacy/reset-password.html"}]
+      }
+    ]
+  }
+}
