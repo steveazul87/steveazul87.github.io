@@ -1,0 +1,1202 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mis Festivos Colombia//Festivos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Festivos Colombia
+X-WR-CALDESC:Días festivos oficiales de Colombia según la Ley Emiliani. M
+ ás en la app Mis Festivos Colombia: https://steveazul87.github.io/festivo
+ s-colombia/
+X-WR-TIMEZONE:America/Bogota
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:20260101-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Festivo: Año Nuevo
+DESCRIPTION:Celebra el inicio de un nuevo año calendario.\n\nPuentes y pla
+ nificador de vacaciones en la app Mis Festivos Colombia: https://steveazul
+ 87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20260112-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260112
+DTEND;VALUE=DATE:20260113
+SUMMARY:Festivo: Día de los Reyes Magos
+DESCRIPTION:Conmemora la visita de los Reyes Magos al Niño Jesús. Se tras
+ lada al lunes por la Ley Emiliani (fecha original: 6/1).\n\nPuentes y plan
+ ificador de vacaciones en la app Mis Festivos Colombia: https://steveazul8
+ 7.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20260323-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Festivo: Día de San José
+DESCRIPTION:Honra a San José\, esposo de la Virgen María. Se traslada al 
+ lunes por la Ley Emiliani (fecha original: 19/3).\n\nPuentes y planificado
+ r de vacaciones en la app Mis Festivos Colombia: https://steveazul87.githu
+ b.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20260402-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:Festivo: Jueves Santo
+DESCRIPTION:Recuerda la Última Cena de Jesús con sus apóstoles.\n\nPuent
+ es y planificador de vacaciones en la app Mis Festivos Colombia: https://s
+ teveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20260403-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Festivo: Viernes Santo
+DESCRIPTION:Conmemora la pasión y muerte de Jesús en la cruz.\n\nPuentes 
+ y planificador de vacaciones en la app Mis Festivos Colombia: https://stev
+ eazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20260501-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Festivo: Día del Trabajo
+DESCRIPTION:Celebra los derechos y las luchas históricas de los trabajador
+ es.\n\nPuentes y planificador de vacaciones en la app Mis Festivos Colombi
+ a: https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20260518-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+SUMMARY:Festivo: Ascensión del Señor
+DESCRIPTION:Celebra la ascensión de Jesús resucitado al cielo. Se traslad
+ a al lunes por la Ley Emiliani (fecha original: 14/5).\n\nPuentes y planif
+ icador de vacaciones en la app Mis Festivos Colombia: https://steveazul87.
+ github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20260608-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260608
+DTEND;VALUE=DATE:20260609
+SUMMARY:Festivo: Corpus Christi
+DESCRIPTION:Celebra la presencia de Cristo en la Eucaristía. Se traslada a
+ l lunes por la Ley Emiliani (fecha original: 4/6).\n\nPuentes y planificad
+ or de vacaciones en la app Mis Festivos Colombia: https://steveazul87.gith
+ ub.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20260615-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:Festivo: Sagrado Corazón de Jesús
+DESCRIPTION:Honra el amor de Jesús representado en su corazón. Se traslad
+ a al lunes por la Ley Emiliani (fecha original: 12/6).\n\nPuentes y planif
+ icador de vacaciones en la app Mis Festivos Colombia: https://steveazul87.
+ github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20260629-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:Festivo: San Pedro y San Pablo
+DESCRIPTION:Honra a los apóstoles San Pedro y San Pablo.\n\nPuentes y plan
+ ificador de vacaciones en la app Mis Festivos Colombia: https://steveazul8
+ 7.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20260713-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:Festivo: Virgen de Chiquinquirá
+DESCRIPTION:Honra a la Virgen de Chiquinquirá\, patrona de Colombia. Se tr
+ aslada al lunes por la Ley Emiliani (fecha original: 9/7).\n\nPuentes y pl
+ anificador de vacaciones en la app Mis Festivos Colombia: https://steveazu
+ l87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20260720-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260721
+SUMMARY:Festivo: Día de la Independencia
+DESCRIPTION:Conmemora el grito de independencia de Colombia en 1810.\n\nPue
+ ntes y planificador de vacaciones en la app Mis Festivos Colombia: https:/
+ /steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20260807-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:Festivo: Batalla de Boyacá
+DESCRIPTION:Conmemora la batalla que selló la independencia de Colombia en
+  1819.\n\nPuentes y planificador de vacaciones en la app Mis Festivos Colo
+ mbia: https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20260817-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:Festivo: Asunción de la Virgen
+DESCRIPTION:Celebra la subida de la Virgen María al cielo en cuerpo y alma
+ . Se traslada al lunes por la Ley Emiliani (fecha original: 15/8).\n\nPuen
+ tes y planificador de vacaciones en la app Mis Festivos Colombia: https://
+ steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20261012-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Festivo: Día de la Raza
+DESCRIPTION:Conmemora la llegada de Colón a América y el encuentro de cul
+ turas.\n\nPuentes y planificador de vacaciones en la app Mis Festivos Colo
+ mbia: https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20261102-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Festivo: Todos los Santos
+DESCRIPTION:Honra a todos los santos de la Iglesia católica. Se traslada a
+ l lunes por la Ley Emiliani (fecha original: 1/11).\n\nPuentes y planifica
+ dor de vacaciones en la app Mis Festivos Colombia: https://steveazul87.git
+ hub.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20261116-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Festivo: Independencia de Cartagena
+DESCRIPTION:Conmemora la independencia de Cartagena de España en 1811. Se 
+ traslada al lunes por la Ley Emiliani (fecha original: 11/11).\n\nPuentes 
+ y planificador de vacaciones en la app Mis Festivos Colombia: https://stev
+ eazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Festivo: Inmaculada Concepción
+DESCRIPTION:Celebra la concepción de la Virgen María sin pecado original.
+ \n\nPuentes y planificador de vacaciones en la app Mis Festivos Colombia: 
+ https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Festivo: Navidad
+DESCRIPTION:Celebra el nacimiento de Jesús.\n\nPuentes y planificador de v
+ acaciones en la app Mis Festivos Colombia: https://steveazul87.github.io/f
+ estivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Festivo: Año Nuevo
+DESCRIPTION:Celebra el inicio de un nuevo año calendario.\n\nPuentes y pla
+ nificador de vacaciones en la app Mis Festivos Colombia: https://steveazul
+ 87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270111-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Festivo: Día de los Reyes Magos
+DESCRIPTION:Conmemora la visita de los Reyes Magos al Niño Jesús. Se tras
+ lada al lunes por la Ley Emiliani (fecha original: 6/1).\n\nPuentes y plan
+ ificador de vacaciones en la app Mis Festivos Colombia: https://steveazul8
+ 7.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Festivo: Día de San José
+DESCRIPTION:Honra a San José\, esposo de la Virgen María. Se traslada al 
+ lunes por la Ley Emiliani (fecha original: 19/3).\n\nPuentes y planificado
+ r de vacaciones en la app Mis Festivos Colombia: https://steveazul87.githu
+ b.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270325-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Festivo: Jueves Santo
+DESCRIPTION:Recuerda la Última Cena de Jesús con sus apóstoles.\n\nPuent
+ es y planificador de vacaciones en la app Mis Festivos Colombia: https://s
+ teveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270326-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Festivo: Viernes Santo
+DESCRIPTION:Conmemora la pasión y muerte de Jesús en la cruz.\n\nPuentes 
+ y planificador de vacaciones en la app Mis Festivos Colombia: https://stev
+ eazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270501-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Festivo: Día del Trabajo
+DESCRIPTION:Celebra los derechos y las luchas históricas de los trabajador
+ es.\n\nPuentes y planificador de vacaciones en la app Mis Festivos Colombi
+ a: https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270510-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Festivo: Ascensión del Señor
+DESCRIPTION:Celebra la ascensión de Jesús resucitado al cielo. Se traslad
+ a al lunes por la Ley Emiliani (fecha original: 6/5).\n\nPuentes y planifi
+ cador de vacaciones en la app Mis Festivos Colombia: https://steveazul87.g
+ ithub.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Festivo: Corpus Christi
+DESCRIPTION:Celebra la presencia de Cristo en la Eucaristía. Se traslada a
+ l lunes por la Ley Emiliani (fecha original: 27/5).\n\nPuentes y planifica
+ dor de vacaciones en la app Mis Festivos Colombia: https://steveazul87.git
+ hub.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270607-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Festivo: Sagrado Corazón de Jesús
+DESCRIPTION:Honra el amor de Jesús representado en su corazón. Se traslad
+ a al lunes por la Ley Emiliani (fecha original: 4/6).\n\nPuentes y planifi
+ cador de vacaciones en la app Mis Festivos Colombia: https://steveazul87.g
+ ithub.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Festivo: San Pedro y San Pablo
+DESCRIPTION:Honra a los apóstoles San Pedro y San Pablo. Se traslada al lu
+ nes por la Ley Emiliani (fecha original: 29/6).\n\nPuentes y planificador 
+ de vacaciones en la app Mis Festivos Colombia: https://steveazul87.github.
+ io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270712-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Festivo: Virgen de Chiquinquirá
+DESCRIPTION:Honra a la Virgen de Chiquinquirá\, patrona de Colombia. Se tr
+ aslada al lunes por la Ley Emiliani (fecha original: 9/7).\n\nPuentes y pl
+ anificador de vacaciones en la app Mis Festivos Colombia: https://steveazu
+ l87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270720-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Festivo: Día de la Independencia
+DESCRIPTION:Conmemora el grito de independencia de Colombia en 1810.\n\nPue
+ ntes y planificador de vacaciones en la app Mis Festivos Colombia: https:/
+ /steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270807-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festivo: Batalla de Boyacá
+DESCRIPTION:Conmemora la batalla que selló la independencia de Colombia en
+  1819.\n\nPuentes y planificador de vacaciones en la app Mis Festivos Colo
+ mbia: https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20270816-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Festivo: Asunción de la Virgen
+DESCRIPTION:Celebra la subida de la Virgen María al cielo en cuerpo y alma
+ . Se traslada al lunes por la Ley Emiliani (fecha original: 15/8).\n\nPuen
+ tes y planificador de vacaciones en la app Mis Festivos Colombia: https://
+ steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20271018-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Festivo: Día de la Raza
+DESCRIPTION:Conmemora la llegada de Colón a América y el encuentro de cul
+ turas. Se traslada al lunes por la Ley Emiliani (fecha original: 12/10).\n
+ \nPuentes y planificador de vacaciones en la app Mis Festivos Colombia: ht
+ tps://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20271101-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Festivo: Todos los Santos
+DESCRIPTION:Honra a todos los santos de la Iglesia católica.\n\nPuentes y 
+ planificador de vacaciones en la app Mis Festivos Colombia: https://stevea
+ zul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20271115-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Festivo: Independencia de Cartagena
+DESCRIPTION:Conmemora la independencia de Cartagena de España en 1811. Se 
+ traslada al lunes por la Ley Emiliani (fecha original: 11/11).\n\nPuentes 
+ y planificador de vacaciones en la app Mis Festivos Colombia: https://stev
+ eazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20271208-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Festivo: Inmaculada Concepción
+DESCRIPTION:Celebra la concepción de la Virgen María sin pecado original.
+ \n\nPuentes y planificador de vacaciones en la app Mis Festivos Colombia: 
+ https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20271225-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Festivo: Navidad
+DESCRIPTION:Celebra el nacimiento de Jesús.\n\nPuentes y planificador de v
+ acaciones en la app Mis Festivos Colombia: https://steveazul87.github.io/f
+ estivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280101-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Festivo: Año Nuevo
+DESCRIPTION:Celebra el inicio de un nuevo año calendario.\n\nPuentes y pla
+ nificador de vacaciones en la app Mis Festivos Colombia: https://steveazul
+ 87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280110-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:Festivo: Día de los Reyes Magos
+DESCRIPTION:Conmemora la visita de los Reyes Magos al Niño Jesús. Se tras
+ lada al lunes por la Ley Emiliani (fecha original: 6/1).\n\nPuentes y plan
+ ificador de vacaciones en la app Mis Festivos Colombia: https://steveazul8
+ 7.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280320-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280321
+SUMMARY:Festivo: Día de San José
+DESCRIPTION:Honra a San José\, esposo de la Virgen María. Se traslada al 
+ lunes por la Ley Emiliani (fecha original: 19/3).\n\nPuentes y planificado
+ r de vacaciones en la app Mis Festivos Colombia: https://steveazul87.githu
+ b.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280413-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280414
+SUMMARY:Festivo: Jueves Santo
+DESCRIPTION:Recuerda la Última Cena de Jesús con sus apóstoles.\n\nPuent
+ es y planificador de vacaciones en la app Mis Festivos Colombia: https://s
+ teveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280414-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Festivo: Viernes Santo
+DESCRIPTION:Conmemora la pasión y muerte de Jesús en la cruz.\n\nPuentes 
+ y planificador de vacaciones en la app Mis Festivos Colombia: https://stev
+ eazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280501-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Festivo: Día del Trabajo
+DESCRIPTION:Celebra los derechos y las luchas históricas de los trabajador
+ es.\n\nPuentes y planificador de vacaciones en la app Mis Festivos Colombi
+ a: https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280529-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280529
+DTEND;VALUE=DATE:20280530
+SUMMARY:Festivo: Ascensión del Señor
+DESCRIPTION:Celebra la ascensión de Jesús resucitado al cielo. Se traslad
+ a al lunes por la Ley Emiliani (fecha original: 25/5).\n\nPuentes y planif
+ icador de vacaciones en la app Mis Festivos Colombia: https://steveazul87.
+ github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280619-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280619
+DTEND;VALUE=DATE:20280620
+SUMMARY:Festivo: Corpus Christi
+DESCRIPTION:Celebra la presencia de Cristo en la Eucaristía. Se traslada a
+ l lunes por la Ley Emiliani (fecha original: 15/6).\n\nPuentes y planifica
+ dor de vacaciones en la app Mis Festivos Colombia: https://steveazul87.git
+ hub.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280626-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280626
+DTEND;VALUE=DATE:20280627
+SUMMARY:Festivo: Sagrado Corazón de Jesús
+DESCRIPTION:Honra el amor de Jesús representado en su corazón. Se traslad
+ a al lunes por la Ley Emiliani (fecha original: 23/6).\n\nPuentes y planif
+ icador de vacaciones en la app Mis Festivos Colombia: https://steveazul87.
+ github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280703-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280703
+DTEND;VALUE=DATE:20280704
+SUMMARY:Festivo: San Pedro y San Pablo
+DESCRIPTION:Honra a los apóstoles San Pedro y San Pablo. Se traslada al lu
+ nes por la Ley Emiliani (fecha original: 29/6).\n\nPuentes y planificador 
+ de vacaciones en la app Mis Festivos Colombia: https://steveazul87.github.
+ io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280710-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280710
+DTEND;VALUE=DATE:20280711
+SUMMARY:Festivo: Virgen de Chiquinquirá
+DESCRIPTION:Honra a la Virgen de Chiquinquirá\, patrona de Colombia. Se tr
+ aslada al lunes por la Ley Emiliani (fecha original: 9/7).\n\nPuentes y pl
+ anificador de vacaciones en la app Mis Festivos Colombia: https://steveazu
+ l87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280720-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280720
+DTEND;VALUE=DATE:20280721
+SUMMARY:Festivo: Día de la Independencia
+DESCRIPTION:Conmemora el grito de independencia de Colombia en 1810.\n\nPue
+ ntes y planificador de vacaciones en la app Mis Festivos Colombia: https:/
+ /steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280807-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:Festivo: Batalla de Boyacá
+DESCRIPTION:Conmemora la batalla que selló la independencia de Colombia en
+  1819.\n\nPuentes y planificador de vacaciones en la app Mis Festivos Colo
+ mbia: https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20280821-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280821
+DTEND;VALUE=DATE:20280822
+SUMMARY:Festivo: Asunción de la Virgen
+DESCRIPTION:Celebra la subida de la Virgen María al cielo en cuerpo y alma
+ . Se traslada al lunes por la Ley Emiliani (fecha original: 15/8).\n\nPuen
+ tes y planificador de vacaciones en la app Mis Festivos Colombia: https://
+ steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20281016-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20281016
+DTEND;VALUE=DATE:20281017
+SUMMARY:Festivo: Día de la Raza
+DESCRIPTION:Conmemora la llegada de Colón a América y el encuentro de cul
+ turas. Se traslada al lunes por la Ley Emiliani (fecha original: 12/10).\n
+ \nPuentes y planificador de vacaciones en la app Mis Festivos Colombia: ht
+ tps://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20281106-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20281106
+DTEND;VALUE=DATE:20281107
+SUMMARY:Festivo: Todos los Santos
+DESCRIPTION:Honra a todos los santos de la Iglesia católica. Se traslada a
+ l lunes por la Ley Emiliani (fecha original: 1/11).\n\nPuentes y planifica
+ dor de vacaciones en la app Mis Festivos Colombia: https://steveazul87.git
+ hub.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20281113-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20281113
+DTEND;VALUE=DATE:20281114
+SUMMARY:Festivo: Independencia de Cartagena
+DESCRIPTION:Conmemora la independencia de Cartagena de España en 1811. Se 
+ traslada al lunes por la Ley Emiliani (fecha original: 11/11).\n\nPuentes 
+ y planificador de vacaciones en la app Mis Festivos Colombia: https://stev
+ eazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20281208-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20281208
+DTEND;VALUE=DATE:20281209
+SUMMARY:Festivo: Inmaculada Concepción
+DESCRIPTION:Celebra la concepción de la Virgen María sin pecado original.
+ \n\nPuentes y planificador de vacaciones en la app Mis Festivos Colombia: 
+ https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20281225-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Festivo: Navidad
+DESCRIPTION:Celebra el nacimiento de Jesús.\n\nPuentes y planificador de v
+ acaciones en la app Mis Festivos Colombia: https://steveazul87.github.io/f
+ estivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290101-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:Festivo: Año Nuevo
+DESCRIPTION:Celebra el inicio de un nuevo año calendario.\n\nPuentes y pla
+ nificador de vacaciones en la app Mis Festivos Colombia: https://steveazul
+ 87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290108-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290108
+DTEND;VALUE=DATE:20290109
+SUMMARY:Festivo: Día de los Reyes Magos
+DESCRIPTION:Conmemora la visita de los Reyes Magos al Niño Jesús. Se tras
+ lada al lunes por la Ley Emiliani (fecha original: 6/1).\n\nPuentes y plan
+ ificador de vacaciones en la app Mis Festivos Colombia: https://steveazul8
+ 7.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290319-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290319
+DTEND;VALUE=DATE:20290320
+SUMMARY:Festivo: Día de San José
+DESCRIPTION:Honra a San José\, esposo de la Virgen María.\n\nPuentes y pl
+ anificador de vacaciones en la app Mis Festivos Colombia: https://steveazu
+ l87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290329-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290329
+DTEND;VALUE=DATE:20290330
+SUMMARY:Festivo: Jueves Santo
+DESCRIPTION:Recuerda la Última Cena de Jesús con sus apóstoles.\n\nPuent
+ es y planificador de vacaciones en la app Mis Festivos Colombia: https://s
+ teveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290330-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290330
+DTEND;VALUE=DATE:20290331
+SUMMARY:Festivo: Viernes Santo
+DESCRIPTION:Conmemora la pasión y muerte de Jesús en la cruz.\n\nPuentes 
+ y planificador de vacaciones en la app Mis Festivos Colombia: https://stev
+ eazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290501-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290501
+DTEND;VALUE=DATE:20290502
+SUMMARY:Festivo: Día del Trabajo
+DESCRIPTION:Celebra los derechos y las luchas históricas de los trabajador
+ es.\n\nPuentes y planificador de vacaciones en la app Mis Festivos Colombi
+ a: https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290514-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290514
+DTEND;VALUE=DATE:20290515
+SUMMARY:Festivo: Ascensión del Señor
+DESCRIPTION:Celebra la ascensión de Jesús resucitado al cielo. Se traslad
+ a al lunes por la Ley Emiliani (fecha original: 10/5).\n\nPuentes y planif
+ icador de vacaciones en la app Mis Festivos Colombia: https://steveazul87.
+ github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290604-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290604
+DTEND;VALUE=DATE:20290605
+SUMMARY:Festivo: Corpus Christi
+DESCRIPTION:Celebra la presencia de Cristo en la Eucaristía. Se traslada a
+ l lunes por la Ley Emiliani (fecha original: 31/5).\n\nPuentes y planifica
+ dor de vacaciones en la app Mis Festivos Colombia: https://steveazul87.git
+ hub.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290611-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290611
+DTEND;VALUE=DATE:20290612
+SUMMARY:Festivo: Sagrado Corazón de Jesús
+DESCRIPTION:Honra el amor de Jesús representado en su corazón. Se traslad
+ a al lunes por la Ley Emiliani (fecha original: 8/6).\n\nPuentes y planifi
+ cador de vacaciones en la app Mis Festivos Colombia: https://steveazul87.g
+ ithub.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290702-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290702
+DTEND;VALUE=DATE:20290703
+SUMMARY:Festivo: San Pedro y San Pablo
+DESCRIPTION:Honra a los apóstoles San Pedro y San Pablo. Se traslada al lu
+ nes por la Ley Emiliani (fecha original: 29/6).\n\nPuentes y planificador 
+ de vacaciones en la app Mis Festivos Colombia: https://steveazul87.github.
+ io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290709-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290709
+DTEND;VALUE=DATE:20290710
+SUMMARY:Festivo: Virgen de Chiquinquirá
+DESCRIPTION:Honra a la Virgen de Chiquinquirá\, patrona de Colombia.\n\nPu
+ entes y planificador de vacaciones en la app Mis Festivos Colombia: https:
+ //steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290720-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290720
+DTEND;VALUE=DATE:20290721
+SUMMARY:Festivo: Día de la Independencia
+DESCRIPTION:Conmemora el grito de independencia de Colombia en 1810.\n\nPue
+ ntes y planificador de vacaciones en la app Mis Festivos Colombia: https:/
+ /steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290807-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290807
+DTEND;VALUE=DATE:20290808
+SUMMARY:Festivo: Batalla de Boyacá
+DESCRIPTION:Conmemora la batalla que selló la independencia de Colombia en
+  1819.\n\nPuentes y planificador de vacaciones en la app Mis Festivos Colo
+ mbia: https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20290820-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290820
+DTEND;VALUE=DATE:20290821
+SUMMARY:Festivo: Asunción de la Virgen
+DESCRIPTION:Celebra la subida de la Virgen María al cielo en cuerpo y alma
+ . Se traslada al lunes por la Ley Emiliani (fecha original: 15/8).\n\nPuen
+ tes y planificador de vacaciones en la app Mis Festivos Colombia: https://
+ steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20291015-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20291015
+DTEND;VALUE=DATE:20291016
+SUMMARY:Festivo: Día de la Raza
+DESCRIPTION:Conmemora la llegada de Colón a América y el encuentro de cul
+ turas. Se traslada al lunes por la Ley Emiliani (fecha original: 12/10).\n
+ \nPuentes y planificador de vacaciones en la app Mis Festivos Colombia: ht
+ tps://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20291105-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:Festivo: Todos los Santos
+DESCRIPTION:Honra a todos los santos de la Iglesia católica. Se traslada a
+ l lunes por la Ley Emiliani (fecha original: 1/11).\n\nPuentes y planifica
+ dor de vacaciones en la app Mis Festivos Colombia: https://steveazul87.git
+ hub.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20291112-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20291112
+DTEND;VALUE=DATE:20291113
+SUMMARY:Festivo: Independencia de Cartagena
+DESCRIPTION:Conmemora la independencia de Cartagena de España en 1811. Se 
+ traslada al lunes por la Ley Emiliani (fecha original: 11/11).\n\nPuentes 
+ y planificador de vacaciones en la app Mis Festivos Colombia: https://stev
+ eazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20291208-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20291208
+DTEND;VALUE=DATE:20291209
+SUMMARY:Festivo: Inmaculada Concepción
+DESCRIPTION:Celebra la concepción de la Virgen María sin pecado original.
+ \n\nPuentes y planificador de vacaciones en la app Mis Festivos Colombia: 
+ https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20291225-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20291225
+DTEND;VALUE=DATE:20291226
+SUMMARY:Festivo: Navidad
+DESCRIPTION:Celebra el nacimiento de Jesús.\n\nPuentes y planificador de v
+ acaciones en la app Mis Festivos Colombia: https://steveazul87.github.io/f
+ estivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300101-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300101
+DTEND;VALUE=DATE:20300102
+SUMMARY:Festivo: Año Nuevo
+DESCRIPTION:Celebra el inicio de un nuevo año calendario.\n\nPuentes y pla
+ nificador de vacaciones en la app Mis Festivos Colombia: https://steveazul
+ 87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300107-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300107
+DTEND;VALUE=DATE:20300108
+SUMMARY:Festivo: Día de los Reyes Magos
+DESCRIPTION:Conmemora la visita de los Reyes Magos al Niño Jesús. Se tras
+ lada al lunes por la Ley Emiliani (fecha original: 6/1).\n\nPuentes y plan
+ ificador de vacaciones en la app Mis Festivos Colombia: https://steveazul8
+ 7.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300325-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300325
+DTEND;VALUE=DATE:20300326
+SUMMARY:Festivo: Día de San José
+DESCRIPTION:Honra a San José\, esposo de la Virgen María. Se traslada al 
+ lunes por la Ley Emiliani (fecha original: 19/3).\n\nPuentes y planificado
+ r de vacaciones en la app Mis Festivos Colombia: https://steveazul87.githu
+ b.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300418-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300418
+DTEND;VALUE=DATE:20300419
+SUMMARY:Festivo: Jueves Santo
+DESCRIPTION:Recuerda la Última Cena de Jesús con sus apóstoles.\n\nPuent
+ es y planificador de vacaciones en la app Mis Festivos Colombia: https://s
+ teveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300419-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300419
+DTEND;VALUE=DATE:20300420
+SUMMARY:Festivo: Viernes Santo
+DESCRIPTION:Conmemora la pasión y muerte de Jesús en la cruz.\n\nPuentes 
+ y planificador de vacaciones en la app Mis Festivos Colombia: https://stev
+ eazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300501-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300501
+DTEND;VALUE=DATE:20300502
+SUMMARY:Festivo: Día del Trabajo
+DESCRIPTION:Celebra los derechos y las luchas históricas de los trabajador
+ es.\n\nPuentes y planificador de vacaciones en la app Mis Festivos Colombi
+ a: https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300603-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300603
+DTEND;VALUE=DATE:20300604
+SUMMARY:Festivo: Ascensión del Señor
+DESCRIPTION:Celebra la ascensión de Jesús resucitado al cielo. Se traslad
+ a al lunes por la Ley Emiliani (fecha original: 30/5).\n\nPuentes y planif
+ icador de vacaciones en la app Mis Festivos Colombia: https://steveazul87.
+ github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300624-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300624
+DTEND;VALUE=DATE:20300625
+SUMMARY:Festivo: Corpus Christi
+DESCRIPTION:Celebra la presencia de Cristo en la Eucaristía. Se traslada a
+ l lunes por la Ley Emiliani (fecha original: 20/6).\n\nPuentes y planifica
+ dor de vacaciones en la app Mis Festivos Colombia: https://steveazul87.git
+ hub.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300701-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300701
+DTEND;VALUE=DATE:20300702
+SUMMARY:Festivo: San Pedro y San Pablo
+DESCRIPTION:Honra a los apóstoles San Pedro y San Pablo. Se traslada al lu
+ nes por la Ley Emiliani (fecha original: 29/6).\n\nPuentes y planificador 
+ de vacaciones en la app Mis Festivos Colombia: https://steveazul87.github.
+ io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300701-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300701
+DTEND;VALUE=DATE:20300702
+SUMMARY:Festivo: Sagrado Corazón de Jesús
+DESCRIPTION:Honra el amor de Jesús representado en su corazón. Se traslad
+ a al lunes por la Ley Emiliani (fecha original: 28/6).\n\nPuentes y planif
+ icador de vacaciones en la app Mis Festivos Colombia: https://steveazul87.
+ github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300715-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300715
+DTEND;VALUE=DATE:20300716
+SUMMARY:Festivo: Virgen de Chiquinquirá
+DESCRIPTION:Honra a la Virgen de Chiquinquirá\, patrona de Colombia. Se tr
+ aslada al lunes por la Ley Emiliani (fecha original: 9/7).\n\nPuentes y pl
+ anificador de vacaciones en la app Mis Festivos Colombia: https://steveazu
+ l87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300720-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300720
+DTEND;VALUE=DATE:20300721
+SUMMARY:Festivo: Día de la Independencia
+DESCRIPTION:Conmemora el grito de independencia de Colombia en 1810.\n\nPue
+ ntes y planificador de vacaciones en la app Mis Festivos Colombia: https:/
+ /steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300807-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300807
+DTEND;VALUE=DATE:20300808
+SUMMARY:Festivo: Batalla de Boyacá
+DESCRIPTION:Conmemora la batalla que selló la independencia de Colombia en
+  1819.\n\nPuentes y planificador de vacaciones en la app Mis Festivos Colo
+ mbia: https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20300819-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300819
+DTEND;VALUE=DATE:20300820
+SUMMARY:Festivo: Asunción de la Virgen
+DESCRIPTION:Celebra la subida de la Virgen María al cielo en cuerpo y alma
+ . Se traslada al lunes por la Ley Emiliani (fecha original: 15/8).\n\nPuen
+ tes y planificador de vacaciones en la app Mis Festivos Colombia: https://
+ steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20301014-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20301014
+DTEND;VALUE=DATE:20301015
+SUMMARY:Festivo: Día de la Raza
+DESCRIPTION:Conmemora la llegada de Colón a América y el encuentro de cul
+ turas. Se traslada al lunes por la Ley Emiliani (fecha original: 12/10).\n
+ \nPuentes y planificador de vacaciones en la app Mis Festivos Colombia: ht
+ tps://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20301104-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20301104
+DTEND;VALUE=DATE:20301105
+SUMMARY:Festivo: Todos los Santos
+DESCRIPTION:Honra a todos los santos de la Iglesia católica. Se traslada a
+ l lunes por la Ley Emiliani (fecha original: 1/11).\n\nPuentes y planifica
+ dor de vacaciones en la app Mis Festivos Colombia: https://steveazul87.git
+ hub.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20301111-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20301111
+DTEND;VALUE=DATE:20301112
+SUMMARY:Festivo: Independencia de Cartagena
+DESCRIPTION:Conmemora la independencia de Cartagena de España en 1811.\n\n
+ Puentes y planificador de vacaciones en la app Mis Festivos Colombia: http
+ s://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20301208-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20301208
+DTEND;VALUE=DATE:20301209
+SUMMARY:Festivo: Inmaculada Concepción
+DESCRIPTION:Celebra la concepción de la Virgen María sin pecado original.
+ \n\nPuentes y planificador de vacaciones en la app Mis Festivos Colombia: 
+ https://steveazul87.github.io/festivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+BEGIN:VEVENT
+UID:20301225-festivo@steveazul87.github.io
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20301225
+DTEND;VALUE=DATE:20301226
+SUMMARY:Festivo: Navidad
+DESCRIPTION:Celebra el nacimiento de Jesús.\n\nPuentes y planificador de v
+ acaciones en la app Mis Festivos Colombia: https://steveazul87.github.io/f
+ estivos-colombia/
+TRANSP:TRANSPARENT
+CATEGORIES:Festivo
+END:VEVENT
+END:VCALENDAR
